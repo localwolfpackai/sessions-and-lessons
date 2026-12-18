@@ -349,7 +349,8 @@ p { text-wrap: pretty; }
 .site-footer__row { display: flex; align-items: center; justify-content: space-between; gap: 1.2rem; flex-wrap: wrap; }
 .site-footer__sign { font-family: var(--serif); font-style: italic; font-size: 1.1rem; color: var(--ink); }
 .site-footer__legal { font-family: var(--mono); font-size: 0.74rem; color: var(--ink-4); letter-spacing: 0.03em; }
-.site-footer__credit { position: relative; display: inline-block; white-space: nowrap; text-decoration: underline; text-underline-offset: 0.2em; }
+.site-footer__by { white-space: nowrap; }
+.site-footer__credit { position: relative; display: inline-block; text-decoration: underline; text-underline-offset: 0.2em; }
 .site-footer__credit:hover { color: var(--ink); }
 .site-footer__credit::after { content: ""; position: absolute; inset: -0.95rem -0.4rem; }
 
