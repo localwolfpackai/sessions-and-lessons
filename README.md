@@ -15,7 +15,7 @@ Lupo's working diary of building with AI as a creative partner: four hand-built 
 - **Type:** Noto Sans Display (main), Fraunces (editorial headings), Geist Mono (labels), Pixelify Sans (line-style, decorative), via Google Fonts
 - **Color:** `oklch()` throughout, light-mode default with a persisted dark toggle
 - Accessible by default: reduced-motion support, focus rings, semantic landmarks, alt text
-- Hosted on Vercel. Every push to `main` goes live.
+- Hosted on Vercel.
 
 ## Run it locally
 
