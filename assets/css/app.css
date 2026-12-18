@@ -349,6 +349,10 @@ p { text-wrap: pretty; }
 .site-footer__row { display: flex; align-items: center; justify-content: space-between; gap: 1.2rem; flex-wrap: wrap; }
 .site-footer__sign { font-family: var(--serif); font-style: italic; font-size: 1.1rem; color: var(--ink); }
 .site-footer__legal { font-family: var(--mono); font-size: 0.74rem; color: var(--ink-4); letter-spacing: 0.03em; }
+.site-footer__by { white-space: nowrap; }
+.site-footer__credit { position: relative; display: inline-block; text-decoration: underline; text-underline-offset: 0.2em; }
+.site-footer__credit:hover { color: var(--ink); }
+.site-footer__credit::after { content: ""; position: absolute; inset: -0.95rem -0.4rem; }
 
 /* ---------- Patterns (brand linework, CSS-generated) ---------- */
 .pat-plus {
@@ -381,6 +385,11 @@ p { text-wrap: pretty; }
   .site-header__row { gap: 0.75rem; }
   .nav { gap: 0.1rem; }
   .nav a { padding: 0.4rem 0.5rem; font-size: 0.82rem; }
+  /* Invisible 44px tap areas; nothing moves or changes size. */
+  .nav a, .iconbtn, .unit__go { position: relative; }
+  .nav a::after { content: ""; position: absolute; inset: -5px 0; }
+  .iconbtn::after { content: ""; position: absolute; inset: -7px; }
+  .unit__go::after { content: ""; position: absolute; inset: -4px; border-radius: 50%; }
 }
 
 /* ---------- Compare: before / after Lighthouse ---------- */
@@ -437,7 +446,8 @@ p { text-wrap: pretty; }
 .compare__mid svg { width: 1.1rem; height: 1.1rem; }
 @media (max-width: 700px) {
   .compare { grid-template-columns: 1fr; }
-  .compare__mid { width: auto; border-inline: none; border-block: var(--rail) solid var(--line); padding: 0.5rem; transform: rotate(90deg); }
+  .compare__mid { width: auto; border-inline: none; border-block: var(--rail) solid var(--line); padding: 0.5rem; }
+  .compare__mid svg { transform: rotate(90deg); }
 }
 
 /* ---------- AI modal ---------- */
